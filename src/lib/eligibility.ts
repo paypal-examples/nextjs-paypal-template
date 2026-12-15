@@ -1,6 +1,6 @@
 import "server-only";
 
-import { fetchEligibleMethods } from "@paypal/react-paypal-js/sdk-v6/server";
+import { fetchEligibleMethods } from "@paypal/react-paypal-js/server";
 import { headers } from "next/headers";
 
 import { getPayPalAccessToken, PAYPAL_ENVIRONMENT } from "@/lib/paypalClient";
@@ -8,7 +8,7 @@ import { calculateCartTotal, type CartItem } from "@/lib/product";
 
 /**
  * Pre-fetch eligible payment methods on the server using the SDK's own server
- * method, `fetchEligibleMethods` (imported from `@paypal/react-paypal-js/sdk-v6/server`).
+ * method, `fetchEligibleMethods` (imported from `@paypal/react-paypal-js/server`).
  *
  * This is a plain server-side async function, NOT a `"use server"` action: it's
  * a render-time READ called directly from the `/checkout` Server Component, so it
