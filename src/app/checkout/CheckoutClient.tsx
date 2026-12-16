@@ -15,7 +15,7 @@ import {
   type OnCancelDataOneTimePayments,
   type OnCompleteData,
   type OnErrorData,
-} from "@paypal/react-paypal-js/sdk-v6";
+} from "@paypal/react-paypal-js";
 import { PRODUCT, type CartItem } from "@/lib/product";
 import { createOrder, captureOrder } from "@/actions/paypal";
 import { clearCart } from "@/actions/cart";

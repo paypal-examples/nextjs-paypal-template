@@ -162,4 +162,4 @@ The Node.js backend handles sensitive PayPal API interactions. This template reu
 
 ## Quick Reference
 
-All SDK components and hooks are imported from `@paypal/react-paypal-js/sdk-v6`. See `src/app/checkout/page.tsx` for the full integration example.
+All SDK components and hooks are imported from `@paypal/react-paypal-js`. See `src/app/checkout/page.tsx` for the full integration example.
